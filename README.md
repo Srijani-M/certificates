@@ -7,4 +7,4 @@ Click on any item below to view the certificate.
 
 - [Finalist, Smart India National Level Hackathon 2024](smartindia_hackathon_2024.pdf)
 - [Open Source Contributor, GirlScript Summer of Code 2024](girlscript_summerofcode_2024.pdf)
-- [Completed Ananya Goldman Sachs Catalyst Program](goldman_catalyst_program.pdf)
+- [Completed Ananya Goldman Sachs Catalyst Program](goldman_catalyst_program_2025.pdf)
